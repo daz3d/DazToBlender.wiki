@@ -1,1 +1,1 @@
-Welcome to the DazToBlender wiki!
+This is the github wiki for Daz 
